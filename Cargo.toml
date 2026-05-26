@@ -1,0 +1,9 @@
+[package]
+name = "xenon-rs"
+version = "0.0.1"
+edition = "2024"
+description = "xenon-rs"
+license = "MIT"
+repository = "https://github.com/noble-gase/xenon-rs"
+
+[dependencies]
